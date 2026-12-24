@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tüm Çiçekler & Fiyatları | Flora & Bloom</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="koleksiyon.css">
+    <script src="koleksiyon.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <p>✨ Dükkandaki tüm tekli çiçekler ve özel aranjmanlar aynı gün teslimat avantajıyla!</p>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Flora<span>&</span>Bloom</a>
+
+            <nav class="nav-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="koleksiyon.html" class="active-link">Tüm Çiçekler</a>
+                <a href="index.html#features">Neden Biz?</a>
+                <a href="index.html#contact">İletişim</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="Sepeti Aç">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menü">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="collection-page">
+        <div class="container">
+            <div class="collection-header">
+                <span class="badge">Dükkandaki Tüm Çiçekler</span>
+                <h1>Çiçek Kataloğu ve Fiyat Listesi</h1>
+                <p>Dükkânımızda bulunan tüm çiçek türlerini ve güncel fiyatlarını inceleyebilir, dilediğinizi sepete ekleyebilirsiniz.</p>
+            </div>
+
+            <div class="collection-toolbar">
+                <div class="filter-buttons" id="collection-filters">
+                    <button class="filter-btn active" data-category="all">Tümü</button>
+                    <button class="filter-btn" data-category="gul">Güller</button>
+                    <button class="filter-btn" data-category="lale-sakayik">Lale & Şakayık</button>
+                    <button class="filter-btn" data-category="orkide-saksi">Orkide & Saksı</button>
+                    <button class="filter-btn" data-category="kır-kuru">Kır & Kuru Çiçekler</button>
+                </div>
+
+                <div class="sort-box">
+                    <label for="sort-select">Sırala:</label>
+                    <select id="sort-select">
+                        <option value="default">Önerilen</option>
+                        <option value="price-asc">Fiyat: Düşükten Yükseğe</option>
+                        <option value="price-desc">Fiyat: Yüksekten Düşüğe</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Ürün Kartları Doğrudan HTML İçinde -->
+            <div class="flower-catalog-grid" id="flower-catalog-grid">
+
+                <!-- 1. Kırmızı Gül -->
+                <article class="flower-card" data-category="gul" data-price="85">
+                    <div class="flower-photo-box">
+                        <span class="flower-stock-badge">Stokta Taze</span>
+                        <img src="kirmizi_gul.jpg" alt="Kırmızı Gül">
+                    </div>
+                    <div class="flower-body">
+                        <span class="flower-unit">Adet Fiyatı</span>
+                        <h2 class="flower-name">Kırmızı Gül</h2>
+                        <p class="flower-note">Klasik kırmızı kadife gül, tekli veya demet olarak hazırlanır.</p>
+                        <div class="flower-footer">
+                            <span class="flower-price">500 ₺</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(101, 'Kırmızı Gül', 500, 'fotolar/kirmizi_gul.jpg')">
+                                <i class="fa-solid fa-plus"></i> Sepete Ekle
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. Pudra Çardak Gülü -->
+                <article class="flower-card" data-category="gul" data-price="95">
+                    <div class="flower-photo-box">
+                        <span class="flower-stock-badge">Özel Tür</span>
+                        <img src="pudra çardak gülü.jpg" alt="Pudra Çardak Gülü">
+                    </div>
+                    <div class="flower-body">
+                        <span class="flower-unit">Adet Fiyatı</span>
+                        <h2 class="flower-name">Pudra Çardak Gülü</h2>
+                        <p class="flower-note">Katmerli yaprak yapısına sahip, hafif kokulu pudra gülü.</p>
+                        <div class="flower-footer">
+                            <span class="flower-price">550 ₺</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(102, 'Pudra Çardak Gülü', 550, 'fotolar/pudra çardak gülü.jpg')">
+                                <i class="fa-solid fa-plus"></i> Sepete Ekle
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Pembe Şakayık -->
+                <article class="flower-card" data-category="lale-sakayik" data-price="160">
+                    <div class="flower-photo-box">
+                        <span class="flower-stock-badge">Popüler</span>
+                        <img src="pembe şakayık.jpg" alt="Pembe Şakayık">
+                    </div>
+                    <div class="flower-body">
+                        <span class="flower-unit">Adet Fiyatı</span>
+                        <h2 class="flower-name">Pembe Şakayık</h2>
+                        <p class="flower-note">Dolgun ve zarif taç yapraklarıyla dikkat çeken mevsim şakayığı.</p>
+                        <div class="flower-footer">
+                            <span class="flower-price">800 ₺</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(103, 'Pembe Şakayık', 800, 'fotolar/pembe şakayık.jpg')">
+                                <i class="fa-solid fa-plus"></i> Sepete Ekle
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. Hollanda Lalesi -->
+                <article class="flower-card" data-category="lale-sakayik" data-price="70">
+                    <div class="flower-photo-box">
+                        <span class="flower-stock-badge">Yeni Geldi</span>
+                        <img src="hollanda lalesi.jpg" alt="Hollanda Lalesi">
+                    </div>
+                    <div class="flower-body">
+                        <span class="flower-unit">Adet Fiyatı</span>
+                        <h2 class="flower-name">Hollanda Lalesi</h2>
+                        <p class="flower-note">Canlı renk seçenekleriyle bahar enerjisi taşıyan taze lale.</p>
+                        <div class="flower-footer">
+                            <span class="flower-price">750 ₺</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(104, 'Hollanda Lalesi', 750, 'fotolar/hollanda lalesi.jpg')">
+                                <i class="fa-solid fa-plus"></i> Sepete Ekle
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Beyaz Orkide -->
+                <article class="flower-card" data-category="orkide-saksi" data-price="1450">
+                    <div class="flower-photo-box">
+                        <span class="flower-stock-badge">Saksılı</span>
+                        <img src="beyaz orkide.jpg" alt="Beyaz Orkide">
+                    </div>
+                    <div class="flower-body">
+                        <span class="flower-unit">Saksı Fiyatı</span>
+                        <h2 class="flower-name">Beyaz Orkide</h2>
+                        <p class="flower-note">Uzun ömürlü, şık saksısında çift dallı Phalaenopsis orkide.</p>
+                        <div class="flower-footer">
+                            <span class="flower-price">1.450 ₺</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(105, 'Beyaz Orkide', 1450, 'fotolar/beyaz orkide.jpg')">
+                                <i class="fa-solid fa-plus"></i> Sepete Ekle
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. Sukulent Aranjmanı -->
+                <article class="flower-card" data-category="orkide-saksi" data-price="620">
+                    <div class="flower-photo-box">
+                        <span class="flower-stock-badge">Kolay Bakım</span>
+                        <img src="skulent aranjmanı.jpg" alt="Sukulent Aranjmanı">
+                    </div>
+                    <div class="flower-body">
+                        <span class="flower-unit">Saksı Fiyatı</span>
+                        <h2 class="flower-name">Sukulent Aranjmanı</h2>
+                        <p class="flower-note">Masa ve raf dekorasyonu için ideal, az su isteyen sukulent.</p>
+                        <div class="flower-footer">
+                            <span class="flower-price">620 ₺</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(106, 'Sukulent Aranjmanı', 620, 'fotolar/skulent aranjmanı.jpg')">
+                                <i class="fa-solid fa-plus"></i> Sepete Ekle
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. Ayçiçeği -->
+                <article class="flower-card" data-category="kır-kuru" data-price="90">
+                    <div class="flower-photo-box">
+                        <span class="flower-stock-badge">Canlı</span>
+                        <img src="aycicegi.jpg" alt="Ayçiçeği">
+                    </div>
+                    <div class="flower-body">
+                        <span class="flower-unit">Adet Fiyatı</span>
+                        <h2 class="flower-name">Ayçiçeği</h2>
+                        <p class="flower-note">Parlak sarı taç yapraklarıyla bulunduğu ortama ferahlık katar.</p>
+                        <div class="flower-footer">
+                            <span class="flower-price">300 ₺</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(107, 'Ayçiçeği', 300, 'fotolar/ayçiçeği.jpg')">
+                                <i class="fa-solid fa-plus"></i> Sepete Ekle
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. Kuru Lavanta Demeti -->
+                <article class="flower-card" data-category="kır-kuru" data-price="340">
+                    <div class="flower-photo-box">
+                        <span class="flower-stock-badge">Kalıcı</span>
+                        <img src="kuru lavanta demeti.jpg" alt="Kuru Lavanta Demeti">
+                    </div>
+                    <div class="flower-body">
+                        <span class="flower-unit">Demet Fiyatı</span>
+                        <h2 class="flower-name">Kuru Lavanta Demeti</h2>
+                        <p class="flower-note">Doğal aromalı, kurutulmuş mor lavanta demeti.</p>
+                        <div class="flower-footer">
+                            <span class="flower-price">340 ₺</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(108, 'Kuru Lavanta Demeti', 340, 'fotolar/kuru lavanta demeti.jpg')">
+                                <i class="fa-solid fa-plus"></i> Sepete Ekle
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 9. Pampas Otu -->
+                <article class="flower-card" data-category="kır-kuru" data-price="110">
+                    <div class="flower-photo-box">
+                        <span class="flower-stock-badge">Dekoratif</span>
+                        <img src="pampas otu.jpg" alt="Pampas Otu">
+                    </div>
+                    <div class="flower-body">
+                        <span class="flower-unit">Dal Fiyatı</span>
+                        <h2 class="flower-name">Pampas Otu</h2>
+                        <p class="flower-note">Modern vazo düzenlemeleri için doğal tüylü pampas dalı.</p>
+                        <div class="flower-footer">
+                            <span class="flower-price">500 ₺</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(109, 'Pampas Otu', 500, 'fotolar/pampas otu.jpg')">
+                                <i class="fa-solid fa-plus"></i> Sepete Ekle
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 10. Beyaz Papatya -->
+                <article class="flower-card" data-category="kır-kuru" data-price="290">
+                    <div class="flower-photo-box">
+                        <span class="flower-stock-badge">Taze</span>
+                        <img src="beyaz papatya.jpg" alt="Beyaz Papatya">
+                    </div>
+                    <div class="flower-body">
+                        <span class="flower-unit">Demet Fiyatı</span>
+                        <h2 class="flower-name">Beyaz Papatya</h2>
+                        <p class="flower-note">Sade ve doğal görünümlü taze kır papatyası demeti.</p>
+                        <div class="flower-footer">
+                            <span class="flower-price">290 ₺</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(110, 'Beyaz Papatya', 290, 'fotolar/beyaz papatya.jpg')">
+                                <i class="fa-solid fa-plus"></i> Sepete Ekle
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Sepet Yan Paneli -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Alışveriş Sepetiniz</h3>
+            <button class="close-cart-btn" id="close-cart-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-footer">
+            <div class="cart-note">
+                <label for="gift-note">Hediye Notunuz (Opsiyonel):</label>
+                <textarea id="gift-note" rows="2" placeholder="Kartınıza yazılacak mesajı buraya girin..."></textarea>
+            </div>
+            <div class="cart-total">
+                <span>Toplam Tutar:</span>
+                <strong id="cart-total-price">0 ₺</strong>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkout-btn">Siparişi Tamamla</button>
+        </div>
+    </aside>
+
+    <div class="toast" id="toast">Ürün sepete eklendi!</div>
+
+    <div class="modal" id="order-modal">
+        <div class="modal-content">
+            <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h3>Siparişiniz Alındı!</h3>
+            <p>Seçtiğiniz çiçekler özenle hazırlanıp teslimat için yola çıkarılacaktır.</p>
+            <button class="btn btn-primary" id="close-modal-btn">Tamam</button>
+        </div>
+    </div>
+
+    <script src="koleksiyon.js"></script>
+</body>
+</html>

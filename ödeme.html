@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ödeme Ekranı | Flora &amp; Bloom</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="ödeme.css">
+    <script src="ödeme.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Flora<span>&amp;</span>Bloom</a>
+            <nav class="nav-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="koleksiyon.html">Tüm Çiçekler</a>
+            </nav>
+            <div class="secure-badge">
+                <i class="fa-solid fa-lock"></i> Güvenli Ödeme
+            </div>
+        </div>
+    </header>
+
+    <main class="checkout-page">
+        <div class="container checkout-grid">
+
+            <!-- Sol Taraf: Form Alanları -->
+            <form id="checkout-form" class="checkout-form" novalidate>
+                <div class="form-card">
+                    <h2><span class="step-num">1</span> Teslimat Bilgileri</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="full-name">Alıcı Ad Soyad *</label>
+                            <input type="text" id="full-name" placeholder="Örn: Ayşe Yılmaz" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon Numarası *</label>
+                            <input type="tel" id="phone" placeholder="05XX XXX XX XX" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-posta Adresi *</label>
+                        <input type="email" id="email" placeholder="ornek@mail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Teslimat Adresi *</label>
+                        <textarea id="address" rows="3" placeholder="Mahalle, sokak, bina no, daire ve ilçe..." required></textarea>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="delivery-date">Teslimat Tarihi *</label>
+                            <input type="date" id="delivery-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="delivery-time">Saat Aralığı</label>
+                            <select id="delivery-time">
+                                <option value="09:00 - 12:00">09:00 - 12:00</option>
+                                <option value="12:00 - 16:00">12:00 - 16:00</option>
+                                <option value="16:00 - 20:00">16:00 - 20:00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="card-note">Hediye Notu (Opsiyonel)</label>
+                        <textarea id="card-note" rows="2" placeholder="Çiçek kartına yazılacak mesaj..."></textarea>
+                    </div>
+                </div>
+
+                <div class="form-card">
+                    <h2><span class="step-num">2</span> Ödeme Bilgileri</h2>
+                    <div class="form-group">
+                        <label for="card-name">Kart Üzerindeki İsim *</label>
+                        <input type="text" id="card-name" placeholder="AD SOYAD" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="card-number">Kart Numarası *</label>
+                        <input type="text" id="card-number" maxlength="19" placeholder="0000 0000 0000 0000" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="card-expiry">Son Kullanma (AA/YY) *</label>
+                            <input type="text" id="card-expiry" maxlength="5" placeholder="08/28" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="card-cvv">CVV *</label>
+                            <input type="text" id="card-cvv" maxlength="3" placeholder="123" required>
+                        </div>
+                    </div>
+                    <p id="form-error" class="form-error" aria-live="polite"></p>
+                    <button type="submit" class="btn btn-primary btn-block pay-btn">
+                        <i class="fa-solid fa-lock"></i> Ödemeyi Onayla
+                    </button>
+                </div>
+            </form>
+
+            <!-- Sağ Taraf: Sipariş Özeti -->
+            <aside class="order-summary">
+                <div class="form-card summary-card">
+                    <h2>Sipariş Özeti</h2>
+                    <div id="summary-items" class="summary-items"></div>
+
+                    <div class="summary-totals">
+                        <div class="summary-row">
+                            <span>Ara Toplam</span>
+                            <span id="summary-subtotal">0 ₺</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Teslimat</span>
+                            <span class="free-shipping">Ücretsiz</span>
+                        </div>
+                        <div class="summary-row total-row">
+                            <strong>Toplam</strong>
+                            <strong id="summary-total">0 ₺</strong>
+                        </div>
+                    </div>
+                    <a href="koleksiyon.html" class="back-to-shop">← Alışverişe Dön</a>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Sipariş Başarılı Modalı -->
+    <div class="modal" id="success-modal">
+        <div class="modal-content">
+            <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h3>Siparişiniz Alındı!</h3>
+            <p>Sipariş numaranız: <strong id="order-code">#FB-1000</strong></p>
+            <p>Çiçekleriniz özenle hazırlanıp seçtiğiniz tarih aralığında teslim edilecektir.</p>
+            <a href="index.html" class="btn btn-primary">Ana Sayfaya Dön</a>
+        </div>
+    </div>
+
+</body>
+</html>

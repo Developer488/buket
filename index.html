@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flora & Bloom | Butik Çiçek Tasarım</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Üst Duyuru Bandı -->
+    <div class="top-bar">
+        <p>✨ Tüm siparişlerde aynı gün teslimat ve özel el yazısı not kartı hediye!</p>
+    </div>
+
+    <!-- Navigasyon -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Flora<span>&</span>Bloom</a>
+
+            <nav class="nav-links">
+                <a href="#hero">Ana Sayfa</a>
+                <a href="koleksiyon.html">Tüm Çiçekler</a>
+                <a href="#features">Neden Biz?</a>
+                <a href="#contact">İletişim</a>
+                <a href="#about">Hakkımızda</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="Sepeti Aç">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menü">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Bölümü -->
+    <section id="hero" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Butik Çiçek Atölyesi</span>
+                <h1>Duygularınızı Zarif Çiçeklerle Buluşturun</h1>
+                <p>Her sabah özenle seçilen taze çiçeklerle, sevdiklerinize anlamlı anlar armağan edin. Tüm çiçek ve fiyat listesine koleksiyon sayfasından ulaşabilirsiniz.</p>
+                <div class="hero-buttons">
+                    <a href="koleksiyon.html" class="btn btn-primary">Tüm Çiçekleri Gör</a>
+                    <a href="#contact" class="btn btn-outline">Özel Sipariş Sor</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=800&q=80" alt="Flora & Bloom Çiçek Atölyesi">
+                <div class="floating-card">
+                    <i class="fa-solid fa-leaf"></i>
+                    <div>
+                        <strong>%100 Taze Çiçek</strong>
+                        <span>Günlük çiftlik tedariği</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Özellikler Bandı -->
+    <section id="features" class="features">
+        <div class="container features-grid">
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                <h3>Aynı Gün Teslimat</h3>
+                <p>Saat 16:00'ya kadar verilen siparişleriniz aynı gün kapınızda.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
+                <h3>Tarladan Kapınıza</h3>
+                <p>Aracısız, en taze mevsim çiçekleriyle hazırlanan düzenlemeler.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                <h3>Özel Not Kartı</h3>
+                <p>Siparişlerinize özel mesaj kartı ücretsiz eklenir.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hakkımızda Bölümü -->
+    <section id="about" class="about-section">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=800&q=80" alt="Flora & Bloom Çiçek Atölyesi">
+                <div class="about-exp-badge">
+                    <strong>2018'den</strong>
+                    <span>Beri Sizinle</span>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="badge">Hikayemiz</span>
+                <h2>Doğanın Zarafetini Her Bukete Taşıyoruz</h2>
+                <p>
+                    <strong>Flora &amp; Bloom</strong> Flora Bloom, çiçeklerin zarafetini ve güzelliğini müşterileriyle buluşturan, deneyimiyle kendini geliştiren bir çiçek işletmesidir. Her çiçeğimizde mutluluk ve özel hissettiren dokunuşlar sunmayı amaçlıyoruz
+                </p>
+                <p>
+                    Her sabah yerel üreticilerden taze olarak temin ettiğimiz mevsim çiçeklerini, modern tasarım anlayışı ve el yapımı dokunuşlarla hazırlıyoruz. Sürdürülebilir ambalajlarımız ve doğa dostu yaklaşımımızla hem sevdiklerinizi hem de gezegenimizi düşünüyoruz.
+                </p>
+
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <strong>12.000+</strong>
+                        <span>Mutlu Teslimat</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong>%100</strong>
+                        <span>Günlük Taze Çiçek</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong>4.9 / 5</strong>
+                        <span>Müşteri Memnuniyeti</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Flora<span>&</span>Bloom</a>
+                <p>Doğanın en zarif renklerini modern tasarım anlayışıyla buluşturuyoruz.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Sayfalar</h4>
+                <ul>
+                    <li><a href="#hero">Ana Sayfa</a></li>
+                    <li><a href="koleksiyon.html">Tüm Çiçekler & Fiyatları</a></li>
+                    <li><a href="#features">Teslimat Koşulları</a></li>
+                    <li><a href="#contact">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>İletişim</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Bağdat Caddesi No: 142, Kadıköy / İstanbul</p>
+                <p><i class="fa-solid fa-phone"></i> +90 (216) 555 01 99</p>
+                <p><i class="fa-solid fa-envelope"></i> merhaba@florabloom.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Flora & Bloom Butik Çiçekçilik. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Sepet Yan Paneli -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Alışveriş Sepetiniz</h3>
+            <button class="close-cart-btn" id="close-cart-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-footer">
+            <div class="cart-note">
+                <label for="gift-note">Hediye Notunuz (Opsiyonel):</label>
+                <textarea id="gift-note" rows="2" placeholder="Kartınıza yazılacak mesajı buraya girin..."></textarea>
+            </div>
+            <div class="cart-total">
+                <span>Toplam Tutar:</span>
+                <strong id="cart-total-price">0 ₺</strong>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkout-btn">Siparişi Tamamla</button>
+        </div>
+    </aside>
+
+    <!-- Bildirim Toast -->
+    <div class="toast" id="toast">Sepet güncellendi!</div>
+
+    <!-- Sipariş Başarılı Modalı -->
+    <div class="modal" id="order-modal">
+        <div class="modal-content">
+            <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h3>Siparişiniz Alındı!</h3>
+            <p>Özenle hazırlayacağımız çiçekleriniz seçtiğiniz adrese en kısa sürede teslim edilecektir.</p>
+            <button class="btn btn-primary" id="close-modal-btn">Harika!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+/* Aktif Menü Linki */
+.active-link {
+    color: var(--accent) !important;
+    font-weight: 700 !important;
+}
+
+/* Sayfa Genel Alanı */
+.collection-page {
+    padding: 50px 0 90px;
+}
+
+/* Üst Başlık Alanı */
+.collection-header {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 36px;
+}
+
+.collection-header h1 {
+    font-family: var(--font-serif);
+    font-size: 3rem;
+    color: var(--primary);
+    line-height: 1.15;
+    margin-bottom: 12px;
+}
+
+.collection-header p {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+/* Araç Çubuğu (Kategori Filtreleri + Sıralama) */
+.collection-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 34px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Etkileşimli Kategori Filtre Butonları */
+.collection-toolbar .filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 0;
+    justify-content: flex-start;
+}
+
+.filter-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 18px;
+    border-radius: 50px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-card);
+    color: var(--text-dark);
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.2s ease, background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.filter-btn:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.filter-btn:active {
+    transform: scale(0.97);
+}
+
+.filter-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* Kategori Ürün Sayacı Rozeti */
+.filter-btn .cat-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 6px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: rgba(45, 71, 57, 0.08);
+    color: var(--primary);
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Seçili (Aktif) Kategori Butonu */
+.filter-btn.active {
+    background-color: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+    box-shadow: 0 6px 16px rgba(45, 71, 57, 0.22);
+}
+
+.filter-btn.active .cat-count {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+/* Fiyat Sıralama Kutusu */
+.sort-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.sort-box select {
+    padding: 9px 16px;
+    border-radius: 50px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-card);
+    color: var(--text-dark);
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sort-box select:hover,
+.sort-box select:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: var(--shadow-sm);
+}
+
+/* Çiçek Kartları Grid Yapısı */
+.flower-catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 28px;
+}
+
+.no-items-msg {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: var(--text-muted);
+    padding: 40px 0;
+    font-size: 1rem;
+}
+
+/* Tekil Çiçek Kartı */
+.flower-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flower-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+}
+
+/* Filtreleme Sırasında Kart Açılış Animasyonu */
+.flower-card.card-reveal {
+    animation: cardFadeIn 0.28s ease forwards;
+}
+
+@keyframes cardFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Kart Fotoğraf Alanı */
+.flower-photo-box {
+    position: relative;
+    height: 240px;
+    overflow: hidden;
+    background-color: var(--bg-main);
+}
+
+.flower-photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s ease;
+}
+
+.flower-card:hover .flower-photo-box img {
+    transform: scale(1.06);
+}
+
+.flower-stock-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 50px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Kart İçerik Alanı */
+.flower-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.flower-unit {
+    font-size: 0.78rem;
+    color: var(--accent);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-bottom: 4px;
+}
+
+.flower-name {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+}
+
+.flower-note {
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    margin-bottom: 18px;
+    flex-grow: 1;
+}
+
+/* Kart Alt Fiyat ve Sepet Alanı */
+.flower-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 14px;
+    border-top: 1px solid var(--border-color);
+}
+
+.flower-price {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.add-to-cart-btn {
+    background: var(--bg-main);
+    color: var(--primary);
+    border: 1px solid var(--primary);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: var(--transition);
+}
+
+.add-to-cart-btn:hover {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 768px) {
+    .collection-header h1 {
+        font-size: 2.3rem;
+    }
+
+    .collection-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .sort-box {
+        justify-content: space-between;
+    }
+}
